@@ -1,0 +1,6 @@
+{
+  "name": "Pintar Komputer",
+  "description": "Kursus Komputer Offline untuk Pemula — Belajar Komputer Jadi Mudah, Praktis dan Menyenangkan!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
